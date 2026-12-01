@@ -10,6 +10,4 @@ Student project for IS117. Bootstrap 5 site for a basketball recruiting platform
 - js/ (contact form validation)
 
 ## Publish on GitHub Pages
-1. Push this folder to a GitHub repository you own.
-2. Open Settings, then Pages. Choose the main branch and the root folder.
-3. Your site appears at https://YOUR-USERNAME.github.io/REPO-NAME/
+1. The site appears at https://github.com/victorvds/DEVELOPER-Victor-Vanderstraeten-IS117-001-Fall-2026
