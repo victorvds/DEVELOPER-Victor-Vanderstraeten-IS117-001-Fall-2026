@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall 2026 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DirectCourt connects college basketball players and coaches directly, with no agent fees.">
+  <title>DirectCourt | Basketball recruiting without agents</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles/main.css" rel="stylesheet">
+  <link href="styles/home.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+<nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Direct<span>Court</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="html/why-direct.html">Why Go Direct</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="platformMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">Platform</a>
+          <ul class="dropdown-menu" aria-labelledby="platformMenu">
+            <li><a class="dropdown-item" href="html/athletes.html">For Athletes</a></li>
+            <li><a class="dropdown-item" href="html/coaches.html">For Coaches</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="html/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main id="main">
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6">
+        <h1>Skip the agent. Call the coach.</h1>
+        <p class="lead mb-4">DirectCourt lets college basketball players show their game, pick the team they want, and talk to coaches. No agent takes a cut.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-ball" href="html/athletes.html">Build your profile</a>
+          <a class="btn btn-ghost" href="html/coaches.html">Find a player</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img class="img-fluid w-100" src="images/court.svg" alt="Top view of a basketball half court with a blue key and an orange hoop">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fee-band" aria-labelledby="feeHeading">
+  <div class="container">
+    <div class="row align-items-center gy-3">
+      <div class="col-md-4"><div class="big">Up to 20%</div></div>
+      <div class="col-md-8">
+        <h2 id="feeHeading" class="h3">That is the share of your paycheck an agent can take.</h2>
+        <p class="mb-0">On a $3,000 monthly salary, 20% is $600 every month. Many agents also place you on whichever team has an open spot, not the team you want.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <div class="container">
+    <h2 class="mb-2">Built for both sides of the recruit</h2>
+    <p class="mb-5 text-secondary">Players choose where they want to play. Coaches see who a player is before they see a stat line.</p>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card site-card h-100">
+          <img src="images/athlete-profile.svg" class="card-img-top" alt="Illustration of a player profile card with photo, stats, and a contact button">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">For athletes</h3>
+            <p class="card-text">Set your team type, country, division, and monthly salary goal. Share your story and your numbers.</p>
+            <a href="html/athletes.html" class="btn btn-ink mt-auto align-self-start">See athlete tools</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card site-card h-100">
+          <img src="images/coach-playbook.svg" class="card-img-top" alt="Illustration of a coach's clipboard with a drawn play">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">For coaches</h3>
+            <p class="card-text">Search by age, height, weight, stats, and goals. Read a player's background, then start the conversation.</p>
+            <a href="html/coaches.html" class="btn btn-ink mt-auto align-self-start">See coach tools</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-12 col-lg-4">
+        <div class="card site-card h-100">
+          <img src="images/hoop.svg" class="card-img-top" alt="Illustration of a basketball hoop and backboard on an orange background">
+          <div class="card-body d-flex flex-column">
+            <h3 class="card-title">Why go direct</h3>
+            <p class="card-text">See what agent fees cost you and how a direct connection changes who you play for.</p>
+            <a href="html/why-direct.html" class="btn btn-ink mt-auto align-self-start">Read the case</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section pt-0">
+  <div class="container">
+    <h2 class="mb-4">How it works</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="step-card"><div class="n">1</div><h3>Create a profile</h3><p class="mb-0">Athletes add stats, goals, and background. Coaches add their program and what they need.</p></div></div>
+      <div class="col-md-4"><div class="step-card"><div class="n">2</div><h3>Search and match</h3><p class="mb-0">Filter by division, country, salary, age, and size until the right fit shows up.</p></div></div>
+      <div class="col-md-4"><div class="step-card"><div class="n">3</div><h3>Talk directly</h3><p class="mb-0">Message each other. Decide together if the bond is real before anyone signs.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container text-center">
+    <h2 class="mb-3">Ready to play for a coach who believes in you?</h2>
+    <a class="btn btn-ball" href="html/contact.html">Contact us</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer mt-auto py-4">
+  <div class="container">
+    <div class="row gy-3 align-items-center">
+      <div class="col-md-5">
+        <div class="brand">Direct<span>Court</span></div>
+        <div>A basketball recruiting platform concept. Built for IS117.</div>
+      </div>
+      <div class="col-md-7 text-md-end">
+        <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Use</a>
+        <span class="mx-2" aria-hidden="true">|</span>
+        <a href="#" data-bs-toggle="modal" data-bs-target="#privacyModal">Privacy</a>
+        <span class="mx-2" aria-hidden="true">|</span>
+        <a href="html/contact.html">Contact</a>
+        <div class="mt-2">&copy; 2026 DirectCourt. All rights reserved.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title fs-3" id="termsTitle">Terms of Use</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <p>DirectCourt is a student project that shows how athletes and coaches could connect without an agent. No real accounts, contracts, or payments exist on this site.</p>
+        <p>Do not enter private information in the contact form. Messages are not stored or sent.</p>
+      </div>
+      <div class="modal-footer"><button type="button" class="btn btn-ink" data-bs-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="privacyModal" tabindex="-1" aria-labelledby="privacyTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title fs-3" id="privacyTitle">Privacy</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <div class="modal-body">
+        <p>This site collects no personal data. The contact form runs in your browser only and does not send or save what you type.</p>
+      </div>
+      <div class="modal-footer"><button type="button" class="btn btn-ink" data-bs-dismiss="modal">Close</button></div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

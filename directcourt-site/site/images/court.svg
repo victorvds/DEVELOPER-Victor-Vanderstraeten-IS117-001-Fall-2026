@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Top view of a basketball half court">
+<!-- DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall 2026 -->
+<rect width="600" height="460" fill="#d9a66b"/>
+<g fill="#cf9a5c"><rect x="0" y="0" width="600" height="46"/><rect x="0" y="92" width="600" height="46"/><rect x="0" y="184" width="600" height="46"/><rect x="0" y="276" width="600" height="46"/><rect x="0" y="368" width="600" height="46"/></g>
+<rect x="210" y="0" width="180" height="250" fill="#1f4e8c"/>
+<g fill="none" stroke="#fff" stroke-width="5">
+<rect x="20" y="14" width="560" height="440"/>
+<rect x="210" y="14" width="180" height="236"/>
+<path d="M210 250 A90 90 0 0 0 390 250"/>
+<path d="M210 250 A90 90 0 0 1 390 250" stroke-dasharray="10 10"/>
+<path d="M60 14 V120 A240 240 0 0 0 540 120 V14"/>
+<path d="M258 14 V54 M342 14 V54"/>
+<path d="M240 454 A60 60 0 0 1 360 454"/>
+</g>
+<line x1="270" y1="40" x2="330" y2="40" stroke="#e4571b" stroke-width="8"/>
+<circle cx="300" cy="62" r="14" fill="none" stroke="#e4571b" stroke-width="6"/>
+</svg>

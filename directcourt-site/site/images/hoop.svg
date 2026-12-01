@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Illustration of a basketball hoop and backboard">
+<!-- DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall 2026 -->
+<rect width="600" height="460" fill="#e4571b"/>
+<rect x="150" y="60" width="300" height="190" rx="8" fill="#f4f4f0" stroke="#101820" stroke-width="8"/>
+<rect x="230" y="130" width="140" height="90" fill="none" stroke="#101820" stroke-width="8"/>
+<ellipse cx="300" cy="260" rx="70" ry="14" fill="none" stroke="#101820" stroke-width="10"/>
+<g stroke="#f4f4f0" stroke-width="4" fill="none"><path d="M236 268 L262 380 M268 272 L284 386 M300 274 V390 M332 272 L316 386 M364 268 L338 380"/><path d="M244 308 H356 M254 346 H346"/></g>
+</svg>

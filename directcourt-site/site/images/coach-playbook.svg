@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Illustration of a coach's clipboard with a play diagram">
+<!-- DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall 2026 -->
+<rect width="600" height="460" fill="#1f4e8c"/>
+<rect x="130" y="40" width="340" height="390" rx="16" fill="#f4f4f0"/>
+<rect x="230" y="22" width="140" height="46" rx="10" fill="#101820"/>
+<g stroke="#101820" stroke-width="6" fill="none" stroke-linecap="round">
+<circle cx="200" cy="160" r="16"/><circle cx="400" cy="160" r="16"/><circle cx="300" cy="230" r="16"/>
+<path d="M176 290 l32 32 M208 290 l-32 32"/><path d="M392 290 l32 32 M424 290 l-32 32"/>
+</g>
+<g stroke="#e4571b" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 14">
+<path d="M216 168 C250 190 270 210 284 226"/><path d="M384 168 C350 190 330 210 316 226"/>
+</g>
+<path d="M300 246 V340" stroke="#e4571b" stroke-width="7" stroke-linecap="round"/>
+<path d="M280 322 L300 346 L320 322" stroke="#e4571b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#9aa5b1"><rect x="170" y="384" width="260" height="10" rx="4"/></g>
+</svg>

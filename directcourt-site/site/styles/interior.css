@@ -1,0 +1,23 @@
+/* DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall, 2026 */
+.page-header {
+  background: var(--wood);
+  border-bottom: 4px solid var(--ink);
+  padding: 2.5rem 0 2.25rem;
+}
+.page-header h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); margin: 0 0 0.35rem; }
+.page-header p { font-size: 1.25rem; margin: 0; max-width: 40rem; }
+.breadcrumb { margin-bottom: 0.75rem; font-size: 1rem; }
+.breadcrumb a { color: var(--ink); }
+.page-body { padding: 3rem 0 4rem; }
+.page-body p { max-width: 42rem; }
+.aside-card { background: var(--ink); color: var(--line); border-radius: 6px; padding: 1.5rem; border-left: 8px solid var(--ball); }
+.aside-card h2 { font-size: 1.8rem; }
+.aside-card li { margin-bottom: 0.5rem; }
+.filter-list { list-style: none; padding: 0; margin: 0; }
+.filter-list li { padding: 0.9rem 0; border-bottom: 2px solid #e3e8ee; }
+.filter-list li:last-child { border-bottom: 0; }
+.filter-list strong { font-family: "Barlow Condensed", sans-serif; font-size: 1.4rem; display: block; }
+.table-fee th { background: var(--ink); color: #fff; font-family: "Barlow Condensed", sans-serif; font-size: 1.2rem; font-weight: 600; }
+.form-label { font-weight: 600; }
+.form-control, .form-select { font-size: 1.1rem; border: 2px solid #9aa5b1; border-radius: 4px; padding: 0.6rem 0.8rem; }
+.form-control:focus, .form-select:focus { border-color: var(--paint); box-shadow: 0 0 0 0.25rem rgba(31, 78, 140, 0.25); }

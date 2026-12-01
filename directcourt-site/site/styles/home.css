@@ -1,0 +1,26 @@
+/* DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall, 2026 */
+.hero {
+  background: var(--ink);
+  color: var(--line);
+  padding: 4.5rem 0 5rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute; right: -140px; bottom: -140px;
+  width: 520px; height: 520px; border-radius: 50%;
+  border: 6px solid rgba(244, 244, 240, 0.08);
+}
+.hero .lead { font-size: 1.35rem; color: #c9d3de; max-width: 34rem; }
+.hero img { border: 3px solid var(--line); border-radius: 6px; }
+.hero h1 { margin-bottom: 1.25rem; }
+
+.fee-band { background: var(--wood); border-top: 4px solid var(--ink); border-bottom: 4px solid var(--ink); padding: 2.5rem 0; }
+.fee-band .big { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: clamp(3.5rem, 10vw, 6rem); line-height: 1; color: var(--ink); }
+
+.home-section { padding: 4.5rem 0; }
+.step-card { border-left: 8px solid var(--ball); background: #f3f6fa; padding: 1.5rem; height: 100%; border-radius: 0 6px 6px 0; }
+.step-card .n { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 2.5rem; color: var(--paint); line-height: 1; }
+
+.cta-band { background: var(--paint); color: #fff; padding: 4rem 0; }

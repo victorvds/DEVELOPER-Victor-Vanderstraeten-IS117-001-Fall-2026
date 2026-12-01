@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-label="Illustration of a basketball player profile card">
+<!-- DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall 2026 -->
+<rect width="600" height="460" fill="#101820"/>
+<rect x="40" y="40" width="520" height="380" rx="14" fill="#18283a" stroke="#2c4560" stroke-width="3"/>
+<circle cx="170" cy="170" r="62" fill="#d9a66b"/>
+<path d="M80 340 C80 262 260 262 260 340 Z" fill="#d9a66b"/>
+<circle cx="236" cy="300" r="34" fill="#e4571b"/>
+<path d="M202 300 H270 M236 266 V334 M212 278 C230 292 230 308 212 322 M260 278 C242 292 242 308 260 322" stroke="#101820" stroke-width="3" fill="none"/>
+<g fill="#fff"><rect x="310" y="96" width="210" height="16" rx="4"/></g>
+<g fill="#5d7a99"><rect x="310" y="132" width="150" height="10" rx="4"/><rect x="310" y="158" width="180" height="10" rx="4"/><rect x="310" y="184" width="120" height="10" rx="4"/></g>
+<g fill="#1f4e8c"><rect x="310" y="236" width="64" height="58" rx="8"/><rect x="386" y="236" width="64" height="58" rx="8"/><rect x="462" y="236" width="64" height="58" rx="8"/></g>
+<g fill="#fff"><rect x="326" y="256" width="32" height="10" rx="3"/><rect x="402" y="256" width="32" height="10" rx="3"/><rect x="478" y="256" width="32" height="10" rx="3"/></g>
+<rect x="310" y="330" width="216" height="46" rx="10" fill="#e4571b"/>
+<rect x="352" y="348" width="132" height="10" rx="4" fill="#101820"/>
+</svg>
