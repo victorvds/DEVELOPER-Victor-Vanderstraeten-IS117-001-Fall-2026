@@ -1,4 +1,4 @@
-/* DEVELOPER: Victor Vanderstraeten, IS117-XXX, Fall, 2026 */
+/* DEVELOPER: Victor Vanderstraeten, IS117-001, Fall, 2026 */
 (function () {
   var form = document.getElementById("contactForm");
   if (!form) { return; }
